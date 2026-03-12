@@ -16,7 +16,6 @@ This wiki documents the overall architecture and design of the fusion perception
 - [[Loss and Training|08-loss-and-training]]
 - [[Inference|09-inference]]
 
----
 
 ## Appendices
 
